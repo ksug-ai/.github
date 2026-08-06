@@ -1,7 +1,7 @@
 # KSUG.AI: KubeSmart & AI User Group  
-🚀 Empowering Multi-Cloud, Cloud Native, Kubernetes, and AI Enthusiasts Worldwide 🚀 Technically, **[KSUG.AI](https://ksug.ai/?ref=github)** is running the largest Kubernetes cluster in the world with **𝟐𝟎𝟎,𝟎𝟎𝟎+** nerds. 😂 
+🚀 Empowering Multi-Cloud, Cloud Native, Kubernetes, and AI Enthusiasts Worldwide 🚀 Technically, **[KSUG.AI](https://ksug.ai/?ref=github)** is running the largest Kubernetes cluster in the world with **𝟐𝟓𝟎,𝟎𝟎𝟎+** nerds. 😂 
 
-𝟐𝟎𝟎,𝟎𝟎𝟎+ followed [KSUG.AI](https://ksug.ai/?ref=github) 🔥
+𝟐𝟓𝟎,𝟎𝟎𝟎+ followed [KSUG.AI](https://ksug.ai/?ref=github) 🔥
 
 ✅ Learn 𝐅𝐀𝐒𝐓𝐄𝐑 ⚡
 
@@ -28,12 +28,12 @@ Access the [latest deals, promos, and discount codes](https://github.com/ksug-ai
 📢 **Follow Us:** [https://linktr.ee/ksug.ai](https://linktr.ee/ksug.ai)  
 
 ### **Community Stats & Links**  
-- 🔗 **KSUG.AI Founder LinkedIn:** [54,000+ followers](https://linkedin.com/in/yongkanghe)  
+- 🔗 **KSUG.AI Founder LinkedIn:** [55,000+ followers](https://linkedin.com/in/yongkanghe)  
 - 📍 **KSUG.AI Meetup:** [38,000+ members](https://www.meetup.com/pro/yongkang)  
-- 💪 **kubestrong LinkedIn:** [36,000+ followers](https://linkedin.com/company/kubestrong)
+- 💪 **kubestrong LinkedIn:** [37,000+ followers](https://linkedin.com/company/kubestrong)
 - 💬 **Cloud Certification Study Group:** [33,000+ members](https://www.linkedin.com/groups/12376235/)
 - 💬 **Cloud Native + AI Group:** [25,000+ members](https://www.linkedin.com/groups/13983251/)  
-- 🔥 **KSUG.AI LinkedIn:** [20,000+ followers](https://linkedin.com/company/95053109)
+- 🔥 **KSUG.AI LinkedIn:** [21,000+ followers](https://linkedin.com/company/95053109)
 - 📪 **KSUG.AI Newsletter:** [16,000+ subscribers](https://www.linkedin.com/newsletters/k8sug-newsletter-7284165390442622976/)
 - ☁️ **awstronaut LinkedIn:** [16,000+ followers](https://linkedin.com/company/awstronaut)  
 - 💻 **Join us on** [Discord](https://discord.com/invite/Rp9WzYyKua), [GitHub](https://github.com/ksug-ai), [WhatsApp](https://chat.whatsapp.com/DMqtkzb3LvM20kN1IMZOW9), [Telegram](https://t.me/+QsBjgoId34EzN2I1), and more!
