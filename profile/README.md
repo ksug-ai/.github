@@ -25,18 +25,18 @@ Access the [latest deals, promos, and discount codes](https://github.com/ksug-ai
 
 📍 **Meetups Around the World!**  
 🌐 **Website:** [https://ksug.ai](https://ksug.ai/save/?ref=github)  
-📢 **Follow Us:** [https://linktr.ee/ksug.ai](https://linktr.ee/ksug.ai)  
+📢 [Signin](https://ksug.ai/signin) to **Opt In** for news, updates → 🔥 [KSUG.AI](https://ksug.ai/signin)
 
 ### **Community Stats & Links**  
-- 🔗 **KSUG.AI Founder LinkedIn:** [56,000+ followers](https://linkedin.com/in/yongkanghe)  
+- 🔗 **KSUG.AI Founder LinkedIn:** [57,000+ followers](https://linkedin.com/in/yongkanghe)  
 - 📍 **KSUG.AI Meetup:** [40,000+ members](https://www.meetup.com/pro/yongkang)  
 - 💪 **kubestrong LinkedIn:** [38,000+ followers](https://linkedin.com/company/kubestrong)
 - 💬 **Cloud Certification Study Group:** [34,000+ members](https://www.linkedin.com/groups/12376235/)
 - 💬 **Cloud Native + AI Group:** [25,000+ members](https://www.linkedin.com/groups/13983251/)  
 - 🔥 **KSUG.AI LinkedIn:** [22,000+ followers](https://linkedin.com/company/95053109)
 - 📪 **KSUG.AI Newsletter:** [17,000+ subscribers](https://www.linkedin.com/newsletters/k8sug-newsletter-7284165390442622976/)
-- ☁️ **awstronaut LinkedIn:** [17,000+ followers](https://linkedin.com/company/awstronaut)  
-- 💻 **Join us on** [Discord](https://discord.com/invite/Rp9WzYyKua), [GitHub](https://github.com/ksug-ai), [WhatsApp](https://chat.whatsapp.com/DMqtkzb3LvM20kN1IMZOW9), [Telegram](https://t.me/+QsBjgoId34EzN2I1), and more!
+- ☁️ **awstronaut LinkedIn:** [18,000+ followers](https://linkedin.com/company/awstronaut)  
+- 💻 **Join us on** [Discord](https://discord.com/invite/Rp9WzYyKua), [GitHub](https://github.com/ksug-ai), [WhatsApp](https://chat.whatsapp.com/DMqtkzb3LvM20kN1IMZOW9), [Telegram](https://t.me/+_S5WurkSrBc0N2U1), and more!
 
 ## Get Involved!  
 ✅ **Attend Our Next Event** – Join us for technical deep dives and networking  
